@@ -1,0 +1,79 @@
+<!DOCTYPE HTML>
+<!--
+	Eventually by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Aha!</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="main.css" />
+		<style>
+			.label {
+				display: none;
+			}
+		</style>
+		<!-- If you use a build tool, reference the SCSS file for development -->
+		<link rel="stylesheet" href="main.scss" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Header -->
+			<header id="header">
+				<div style="display: flex; align-items: center; padding: 0;">
+					<img src="https://res.cloudinary.com/dq6xqk5au/image/upload/v1759173279/White_hq309q.png" alt="Logo" style="height: 10em; margin-right: 0.5em; margin-bottom: 0em;">
+				</div>
+				<h1 style="margin: 0; margin-top: 0em">Connect Right Now <br> with High-Paying <br> Construction Jobs <br/>  </h1> 					
+				<h3 style="padding-bottom: 0em; margin-top: 1em;">Powered by whole engine systems on Social Media  <br/> </h3> 	
+			</header>
+
+		<div style="display: flex; align-items: center; padding: 0;margin-top: 0.5em;">
+				<p> Get free eBooks, Promotions & Know if you're a fit</p>
+		</div>
+		<!-- Signup Form -->
+	<form id="signup-form" style="margin-bottom: 10em; margin-top: 0em; width: 100%;">
+		<input style="width:auto;" type="text" name="name" required placeholder="Enter your Name" />
+		<input style="width:auto;" type="email" name="email" required placeholder="Enter your Email" />
+		
+		<div style="display: flex; align-items: center;">
+		<button style="display: flex; align-items: center; padding: 1.5em 4em 1.5em 4em; width:auto; margin:auto" type="submit">Submit</button>
+		</div>
+	</form>
+
+	<script>
+		document.getElementById("signup-form").addEventListener("submit", function (e) {
+			e.preventDefault();
+			const form = e.target;
+			const name = form.name.value.trim();
+			const email = form.email.value.trim();
+
+			fetch("https://script.google.com/macros/s/AKfycbym2b2vjjOrYecYFWfMnX0U09Ko16ZIxwYB3isCCzdGNzyt-j768Jp79xov-nvkFMdD/exec", {
+				method: "POST",
+				mode: "no-cors",
+				body: new URLSearchParams({ name, email }),
+			});
+
+			alert("Thank you! Your info has been submitted.");
+			form.reset();
+		});
+	</script>
+
+		<!-- Footer -->
+			<footer id="footer" style="opacity: 1; position: relative; bottom: auto; left: auto; margin-top: 2em; color: rgba(255,255,255,0.85);">
+				<ul class="icons">
+					<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+					<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+					<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+					<li><a href="#" class="icon fa-envelope"><span class="label">Email</span></a></li>
+				</ul>
+				<ul class="copyright" style="opacity: 0.2; width: 100%; text-align: left;">
+					<li>2025 &copy; American Housing Author</li><li>Base: <a href="http://html5up.net">HTML5 UP</a></li>
+				</ul>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="main.js"></script>
+
+	
